@@ -1,0 +1,23 @@
+# Compiled binaries
+databos
+*.o
+*.exe
+
+# Database storage
+databos_storage/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.a
+*.so
+*.dylib
